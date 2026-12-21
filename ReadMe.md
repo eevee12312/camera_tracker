@@ -6,4 +6,4 @@ y axis using 2 drive rotors
 another idea is to connect the motors to controller for manual control
 
 
-use the cannon's microsd card
+use the cannon's microsd card (optinal)
