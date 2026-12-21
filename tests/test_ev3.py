@@ -1,9 +1,17 @@
 import ev3_dc as ev3
-#python3 -m pip install ev3_dc
+from time import sleep
 
-brick = ev3.EV3(protocol=ev3.USB)
+with ev3.Motor(
+    ev3.PORT_B,
+    protocol=ev3.BLUETOOTH,
+    host="00:16:53:65:77:3D"
+) as motor:
 
-pan = ev3.Motor(ev3.PORT_A, ev3_obj=brick)
-tilt = ev3.Motor(ev3.PORT_B, ev3_obj=brick)
+    print("Motor connected!")
 
-pan.move_by(90, speed=20).start()
+    print(dir(motor))
+    motor.start_move(speed=100)
+    sleep(3)
+
+    motor.stop()
+    print("motor stopped")
