@@ -16,7 +16,7 @@ hands = mp_hands.Hands(
 )
 
 # Open webcam
-camera = cv2.VideoCapture(0)
+camera = cv2.VideoCapture(2)
 
 
 def recognize_gesture(hand, handedness):
