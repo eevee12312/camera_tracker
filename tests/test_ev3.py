@@ -3,12 +3,18 @@ import cv2
 import mediapipe as mp
 import ev3_dc as ev3
 from time import monotonic
-
+import os
+from dotenv import load_dotenv
 # ==============================
 # CONFIGURATION
 # ==============================
 
-EV3_MAC = "00:16:53:65:77:3D"
+
+
+# ==============================
+# CONFIGURATION
+# ==============================
+EV3_MAC = str(os.getenv("EV3_MAC"))
 MOTOR_PORT = ev3.PORT_A
 CAMERA_INDEX = 2
 
